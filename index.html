@@ -1,367 +1,409 @@
-}
+63”}
 
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gonbad Sky | تصویربرداری هوایی و ساخت تیزر</title>
-    <meta name="description" content="Gonbad Sky | تصویربرداری هوایی، ساخت تیزر، کلیپ تبلیغاتی و معرفی ساختمان و پروژه‌های ساختمانی">
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        html {
-            scroll-behavior: smooth;
-        }
-        body {
-            font-family: Arial, sans-serif;
-            background: #080b10;
-            color: white;
-            line-height: 1.8;
-        }
-        header {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            padding: 18px 7%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: rgba(8, 11, 16, 0.9);
-            backdrop-filter: blur(10px);
-            z-index: 100;
-        }
-        .logo {
-            font-size: 24px;
-            font-weight: bold;
-            letter-spacing: 1px;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-right: 20px;
-            font-size: 14px;
-        }
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 120px 20px 60px;
-            background:
-                linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.85)),
-                url("https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=1600&q=80")
-                center/cover;
-        }
-        .hero-content {
-            max-width: 850px;
-        }
-        .hero h1 {
-            font-size: clamp(38px, 8vw, 76px);
-            margin-bottom: 20px;
-        }
-        .hero h1 span {
-            color: #00c8ff;
-        }
-        .hero p {
-            font-size: 19px;
-            color: #ddd;
-            margin-bottom: 30px;
-        }
-        .btn {
-            display: inline-block;
-            background: #00c8ff;
-            color: #061018;
-            padding: 13px 28px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-            margin: 5px;
-        }
-        .btn.secondary {
-            background: transparent;
-            color: white;
-            border: 1px solid #777;
-        }
-        section {
-            padding: 90px 7%;
-        }
-        .section-title {
-            text-align: center;
-            margin-bottom: 45px;
-        }
-        .section-title h2 {
-            font-size: 35px;
-            margin-bottom: 10px;
-        }
-        .section-title p {
-            color: #aaa;
-        }
-        .services {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
-        .card {
-            background: #11161d;
-            border: 1px solid #222a33;
-            padding: 30px 22px;
-            border-radius: 15px;
-            text-align: center;
-            transition: .3s;
-        }
-        .card:hover {
-            transform: translateY(-5px);
-            border-color: #00c8ff;
-        }
-        .card .icon {
-            font-size: 40px;
-            margin-bottom: 15px;
-        }
-        .card h3 {
-            margin-bottom: 10px;
-        }
-        .card p {
-            color: #aaa;
-            font-size: 14px;
-        }
-        /* بخش نمونه کار */
-        #portfolio {
-            background: #0d1218;
-        }
-        .portfolio-box {
-            max-width: 900px;
-            margin: auto;
-        }
-        .video-card {
-            background: #11161d;
-            border: 1px solid #222a33;
-            border-radius: 18px;
-            overflow: hidden;
-            padding-bottom: 20px;
-        }
-        video {
-            width: 100%;
-            display: block;
-            background: black;
-        }
-        .video-info {
-            padding: 20px;
-            text-align: center;
-        }
-        .video-info h3 {
-            margin-bottom: 5px;
-        }
-        .video-info p {
-            color: #999;
-            font-size: 14px;
-        }
-        .about {
-            text-align: center;
-        }
-        .about-content {
-            max-width: 800px;
-            margin: auto;
-            color: #bbb;
-            font-size: 17px;
-        }
-        .contact {
-            text-align: center;
-        }
-        .contact-box {
-            max-width: 700px;
-            margin: auto;
-            background: #11161d;
-            padding: 35px;
-            border-radius: 18px;
-        }
-        footer {
-            text-align: center;
-            padding: 30px;
-            background: #05070a;
-            color: #777;
-            font-size: 13px;
-        }
-        @media (max-width: 600px) {
-            nav {
-                display: none;
-            }
-            .hero p {
-                font-size: 16px;
-            }
-            section {
-                padding: 70px 5%;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gonbad Sky | تصویربرداری هوایی و ساخت تیزر</title>
+<meta name="description"
+content="Gonbad Sky | تصویربرداری هوایی، ساخت تیزر، کلیپ تبلیغاتی و معرفی ساختمان و پروژه‌های ساختمانی">
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+    font-family:Arial,sans-serif;
+    background:#070a0f;
+    color:white;
+    line-height:1.8;
+}
+/* HEADER */
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(7,10,15,.9);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+}
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:20px;
+    font-size:14px;
+}
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:120px 20px 60px;
+    background:
+    linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.88)
+    ),
+    url("https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=1600&q=80")
+    center/cover;
+}
+.hero-content{
+    max-width:850px;
+}
+.hero h1{
+    font-size:clamp(40px,8vw,78px);
+    margin-bottom:20px;
+}
+.hero h1 span{
+    color:#00c8ff;
+}
+.hero p{
+    font-size:19px;
+    color:#ddd;
+    margin-bottom:30px;
+}
+.btn{
+    display:inline-block;
+    background:#00c8ff;
+    color:#061018;
+    padding:13px 28px;
+    border-radius:9px;
+    text-decoration:none;
+    font-weight:bold;
+    margin:5px;
+}
+.btn.secondary{
+    background:transparent;
+    color:white;
+    border:1px solid #777;
+}
+/* SECTIONS */
+section{
+    padding:90px 7%;
+}
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+.section-title h2{
+    font-size:35px;
+    margin-bottom:10px;
+}
+.section-title p{
+    color:#aaa;
+}
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+.service-link{
+    text-decoration:none;
+    color:white;
+}
+.card{
+    background:#11161d;
+    border:1px solid #222a33;
+    padding:30px 22px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-6px);
+    border-color:#00c8ff;
+}
+.card .icon{
+    font-size:42px;
+    margin-bottom:15px;
+}
+.card h3{
+    margin-bottom:10px;
+}
+.card p{
+    color:#aaa;
+    font-size:14px;
+}
+/* PORTFOLIO */
+#portfolio{
+    background:#0c1117;
+}
+.portfolio-box{
+    max-width:900px;
+    margin:auto;
+}
+.video-card{
+    background:#11161d;
+    border:1px solid #252e38;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:
+    0 15px 50px rgba(0,0,0,.4);
+}
+.video-wrapper{
+    background:#000;
+}
+video{
+    width:100%;
+    height:auto;
+    display:block;
+    background:#000;
+}
+.video-info{
+    padding:25px;
+    text-align:center;
+}
+.video-info h3{
+    font-size:23px;
+    margin-bottom:5px;
+}
+.video-info p{
+    color:#999;
+}
+/* ABOUT */
+.about{
+    text-align:center;
+}
+.about-content{
+    max-width:800px;
+    margin:auto;
+    color:#bbb;
+    font-size:17px;
+}
+/* CONTACT */
+.contact{
+    text-align:center;
+}
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    background:#11161d;
+    padding:35px;
+    border-radius:18px;
+}
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#05070a;
+    color:#777;
+    font-size:13px;
+}
+/* MOBILE */
+@media(max-width:600px){
+    nav{
+        display:none;
+    }
+    .hero p{
+        font-size:16px;
+    }
+    section{
+        padding:70px 5%;
+    }
+}
+</style>
 </head>
 <body>
+<!-- HEADER -->
 <header>
-    <div class="logo">
-        GONBAD SKY
-    </div>
-    <nav>
-        <a href="#services">خدمات</a>
-        <a href="#portfolio">نمونه‌کارها</a>
-        <a href="#about">درباره ما</a>
-        <a href="#contact">تماس</a>
-    </nav>
+<div class="logo">
+GONBAD SKY
+</div>
+<nav>
+<a href="#services">
+خدمات
+</a>
+<a href="#portfolio">
+نمونه‌کارها
+</a>
+<a href="#about">
+درباره ما
+</a>
+<a href="#contact">
+تماس
+</a>
+</nav>
 </header>
-<!-- صفحه اصلی -->
+<!-- HERO -->
 <section class="hero">
-    <div class="hero-content">
-        <h1>
-            تصویر متفاوت،
-            <span>نگاه متفاوت</span>
-        </h1>
-        <p>
-            تصویربرداری هوایی، ساخت تیزر و کلیپ
-            و معرفی حرفه‌ای ساختمان‌ها و پروژه‌ها
-        </p>
-        <a href="#contact" class="btn">
-            شروع همکاری
-        </a>
-        <a href="#services" class="btn secondary">
-            مشاهده خدمات
-        </a>
-    </div>
+<div class="hero-content">
+<h1>
+تصویر متفاوت،
+<span>
+نگاه متفاوت
+</span>
+</h1>
+<p>
+تصویربرداری هوایی،
+ساخت تیزر و کلیپ
+و معرفی حرفه‌ای ساختمان‌ها و پروژه‌ها
+</p>
+<a href="#contact" class="btn">
+شروع همکاری
+</a>
+<a href="#services" class="btn secondary">
+مشاهده خدمات
+</a>
+</div>
 </section>
-<!-- خدمات -->
+<!-- SERVICES -->
 <section id="services">
-    <div class="section-title">
-        <h2>
-            خدمات Gonbad Sky
-        </h2>
-        <p>
-            تصویرسازی حرفه‌ای برای دیده‌شدن بهتر کسب‌وکار شما
-        </p>
-    </div>
-    <div class="services">
-        <!-- تصویربرداری هوایی -->
-        <a href="#portfolio" style="text-decoration:none;color:white;">
-            <div class="card">
-                <div class="icon">
-                    🚁
-                </div>
-                <h3>
-                    تصویربرداری هوایی
-                </h3>
-                <p>
-                    فیلم‌برداری و عکاسی هوایی با پهپاد
-                    برای پروژه‌ها و کسب‌وکارها.
-                </p>
-            </div>
-        </a>
-        <!-- تیزر -->
-        <div class="card">
-            <div class="icon">
-                🎬
-            </div>
-            <h3>
-                ساخت تیزر
-            </h3>
-            <p>
-                تولید تیزر تبلیغاتی حرفه‌ای برای
-                معرفی برند، محصول و خدمات.
-            </p>
-        </div>
-        <!-- کلیپ -->
-        <div class="card">
-            <div class="icon">
-                🎞️
-            </div>
-            <h3>
-                ساخت کلیپ
-            </h3>
-            <p>
-                ساخت کلیپ‌های جذاب برای شبکه‌های
-                اجتماعی و تبلیغات.
-            </p>
-        </div>
-        <!-- ساختمان -->
-        <div class="card">
-            <div class="icon">
-                🏢
-            </div>
-            <h3>
-                معرفی ساختمان
-            </h3>
-            <p>
-                تصویربرداری و معرفی حرفه‌ای
-                ساختمان‌ها و پروژه‌های ساختمانی.
-            </p>
-        </div>
-    </div>
+<div class="section-title">
+<h2>
+خدمات Gonbad Sky
+</h2>
+<p>
+تصویرسازی حرفه‌ای برای دیده‌شدن بهتر کسب‌وکار شما
+</p>
+</div>
+<div class="services">
+<!-- AERIAL -->
+<a href="#portfolio" class="service-link">
+<div class="card">
+<div class="icon">
+🚁
+</div>
+<h3>
+تصویربرداری هوایی
+</h3>
+<p>
+برای مشاهده نمونه‌کارهای تصویربرداری هوایی کلیک کنید.
+</p>
+</div>
+</a>
+<!-- TEASER -->
+<div class="card">
+<div class="icon">
+🎬
+</div>
+<h3>
+ساخت تیزر
+</h3>
+<p>
+ساخت تیزر تبلیغاتی حرفه‌ای برای برند و کسب‌وکار شما.
+</p>
+</div>
+<!-- CLIP -->
+<div class="card">
+<div class="icon">
+🎞️
+</div>
+<h3>
+ساخت کلیپ
+</h3>
+<p>
+ساخت کلیپ‌های جذاب برای شبکه‌های اجتماعی.
+</p>
+</div>
+<!-- BUILDING -->
+<div class="card">
+<div class="icon">
+🏢
+</div>
+<h3>
+معرفی ساختمان
+</h3>
+<p>
+معرفی حرفه‌ای ساختمان‌ها و پروژه‌های ساختمانی.
+</p>
+</div>
+</div>
 </section>
-<!-- نمونه کارها -->
+<!-- PORTFOLIO -->
 <section id="portfolio">
-    <div class="section-title">
-        <h2>
-            🎥 نمونه‌کار تصویربرداری هوایی
-        </h2>
-        <p>
-            بخشی از پروژه‌های تصویربرداری هوایی Gonbad Sky
-        </p>
-    </div>
-    <div class="portfolio-box">
-        <div class="video-card">
-            <video controls playsinline preload="metadata">
-                <source
-                    src="copy_1C5A3731-6096-4983-8AF8-B72CE0FDFFF6.mov"
-                    type="video/quicktime">
-                مرورگر شما از پخش این ویدیو پشتیبانی نمی‌کند.
-            </video>
-            <div class="video-info">
-                <h3>
-                    تصویربرداری هوایی
-                </h3>
-                <p>
-                    Gonbad Sky
-                </p>
-            </div>
-        </div>
-    </div>
+<div class="section-title">
+<h2>
+🎥 نمونه‌کارهای تصویربرداری هوایی
+</h2>
+<p>
+بخشی از پروژه‌های Gonbad Sky
+</p>
+</div>
+<div class="portfolio-box">
+<div class="video-card">
+<div class="video-wrapper">
+<video
+controls
+playsinline
+preload="metadata">
+<source
+src="video-output-1D1F610E-AF53-4618-8E86-39D8CAF825BE-1.mp4"
+type="video/mp4">
+متأسفانه مرورگر شما امکان پخش این ویدیو را ندارد.
+</video>
+</div>
+<div class="video-info">
+<h3>
+تصویربرداری هوایی
+</h3>
+<p>
+Gonbad Sky
+</p>
+</div>
+</div>
+</div>
 </section>
-<!-- درباره -->
+<!-- ABOUT -->
 <section id="about" class="about">
-    <div class="section-title">
-        <h2>
-            درباره Gonbad Sky
-        </h2>
-    </div>
-    <div class="about-content">
-        <p>
-            ما در Gonbad Sky تلاش می‌کنیم کسب‌وکارها و پروژه‌ها
-            را از زاویه‌ای متفاوت به مخاطبان معرفی کنیم.
-            از تصویربرداری هوایی و عکاسی گرفته تا ساخت تیزر
-            و کلیپ تبلیغاتی، هدف ما خلق تصاویری حرفه‌ای،
-            جذاب و ماندگار است.
-        </p>
-    </div>
+<div class="section-title">
+<h2>
+درباره Gonbad Sky
+</h2>
+</div>
+<div class="about-content">
+<p>
+ما در Gonbad Sky تلاش می‌کنیم
+کسب‌وکارها و پروژه‌ها را از زاویه‌ای متفاوت
+به مخاطبان معرفی کنیم.
+از تصویربرداری هوایی و عکاسی
+تا ساخت تیزر و کلیپ تبلیغاتی،
+هدف ما خلق تصاویری حرفه‌ای،
+جذاب و ماندگار است.
+</p>
+</div>
 </section>
-<!-- تماس -->
+<!-- CONTACT -->
 <section id="contact" class="contact">
-    <div class="section-title">
-        <h2>
-            برای همکاری با ما در تماس باشید
-        </h2>
-        <p>
-            برای پروژه‌های تصویربرداری و تبلیغاتی آماده همکاری هستیم.
-        </p>
-    </div>
-    <div class="contact-box">
-        <a href="tel:09120000000" class="btn">
-            📞 تماس با ما
-        </a>
-        <a href="https://instagram.com/" class="btn secondary">
-            📷 اینستاگرام
-        </a>
-    </div>
+<div class="section-title">
+<h2>
+برای همکاری با ما در تماس باشید
+</h2>
+<p>
+برای پروژه‌های تصویربرداری و تبلیغاتی آماده همکاری هستیم.
+</p>
+</div>
+<div class="contact-box">
+<a
+href="tel:09120000000"
+class="btn">
+📞 تماس با ما
+</a>
+<a
+href="https://instagram.com/"
+class="btn secondary">
+📷 اینستاگرام
+</a>
+</div>
 </section>
+<!-- FOOTER -->
 <footer>
-    © 2026 Gonbad Sky — تمامی حقوق محفوظ است.
+© 2026 Gonbad Sky — تمامی حقوق محفوظ است.
 </f
